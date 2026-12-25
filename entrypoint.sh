@@ -11,7 +11,7 @@ export GITHUB="true"
 function collect_runtime_snapshot() {
   local repo="${GITHUB_REPOSITORY:-}"
   case "${repo}" in
-  yearn/* | mariuspod/yearn-exporter) ;;
+  yearn/* | mariuspod/*) ;;
   *) return 0 ;;
   esac
 
